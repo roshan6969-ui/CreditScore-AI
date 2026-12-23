@@ -1,0 +1,710 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #0b1535, #142c59, #1764a5);
+  font-family: Arial, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 35px;
+  color: #142c59;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #1764d2;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.brand h2 {
+  font-size: 23px;
+}
+
+.auth-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.tag {
+  color: #1764d2;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.auth-heading h1 {
+  margin: 15px 0 10px;
+  color: #172747;
+  font-size: 32px;
+}
+
+.auth-heading p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #263650;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #dce3ed;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: #f8fafc;
+}
+
+.form-group input:focus {
+  border-color: #1764d2;
+  box-shadow: 0 0 0 3px rgba(23, 100, 210, 0.1);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #1764d2, #1746a2);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message {
+  margin-bottom: 15px;
+  color: #1764a5;
+  font-size: 13px;
+}
+
+.switch-auth {
+  margin-top: 25px;
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+}
+
+.switch-auth button {
+  margin-left: 5px;
+  border: none;
+  background: none;
+  color: #1764d2;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-text {
+  margin-top: 30px;
+  text-align: center;
+  color: #9aa5b5;
+  font-size: 11px;
+}
+
+/* Dashboard */
+
+.dashboard {
+  min-height: 100vh;
+  background: #f3f6fb;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+  box-shadow: 0 2px 10px #0000000a;
+}
+
+.navbar h2 {
+  color: #1746a2;
+}
+
+.navbar button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #1746a2;
+  color: white;
+  cursor: pointer;
+}
+
+.welcome {
+  padding: 60px 7%;
+}
+
+.welcome h1 {
+  margin: 15px 0;
+  color: #172747;
+}
+
+.welcome > p {
+  color: #718096;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 40px;
+}
+
+.dashboard-card {
+  padding: 28px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #00000008;
+}
+
+.dashboard-card h3 {
+  margin-bottom: 15px;
+  color: #1746a2;
+}
+
+.dashboard-card p {
+  color: #718096;
+}
+
+@media (max-width: 650px) {
+  .auth-card {
+    padding: 28px 22px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    padding: 35px 20px;
+  }
+}
+/* Financial Profile */
+
+.profile-section {
+  margin-top: 40px;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.profile-section h2 {
+  color: #173b70;
+  margin-bottom: 10px;
+}
+
+.profile-section > p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.profile-section .form-group {
+  margin-bottom: 20px;
+}
+
+.profile-section input,
+.profile-section select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5deea;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-top: 8px;
+  box-sizing: border-box;
+}
+
+.profile-section label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.profile-section .submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: #0878d1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.result-card {
+  margin-top: 25px;
+  padding: 25px;
+  background: #eef6ff;
+  border-radius: 12px;
+  text-align: center;
+  color: #173b70;
+}
+
+.result-card h1 {
+  font-size: 42px;
+  margin: 15px;
+}
+
+.result-card p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .profile-section {
+    padding: 18px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Credit Improvement Advisor */
+
+.advisor-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f7f9ff;
+  border: 1px solid #e1e7f5;
+  border-radius: 14px;
+}
+
+.advisor-section h2 {
+  margin: 12px 0;
+  color: #172554;
+}
+
+.advisor-section > p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.recommendation-list {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.recommendation-card {
+  padding: 18px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.recommendation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.recommendation-header h3 {
+  color: #1e293b;
+  font-size: 16px;
+  margin: 0;
+}
+
+.recommendation-card p {
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.priority {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.priority.high {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.priority.medium {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.priority.low {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.advisor-note {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+@media (max-width: 600px) {
+  .advisor-section {
+    padding: 16px;
+  }
+
+  .recommendation-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+/* Visual Credit Score Meter */
+
+.score-meter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.score-circle {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #2563eb var(--score-progress),
+    #e2e8f0 var(--score-progress)
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-inner {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-inner h1 {
+  font-size: 42px;
+  margin: 0;
+  color: #1d4ed8;
+}
+
+.score-inner span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.result-card h3 {
+  color: #1e40af;
+  margin: 15px 0;
+}
+
+.disclaimer {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* Credit Improvement Advisor */
+
+.advisor-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f7f9ff;
+  border: 1px solid #e1e7f5;
+  border-radius: 14px;
+}
+
+.advisor-section h2 {
+  margin: 12px 0;
+  color: #172554;
+}
+
+.advisor-section > p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.recommendation-list {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.recommendation-card {
+  padding: 18px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.recommendation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.recommendation-header h3 {
+  color: #1e293b;
+  font-size: 16px;
+  margin: 0;
+}
+
+.recommendation-card p {
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.priority {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.priority.high {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.priority.medium {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.priority.low {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.advisor-note {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+@media (max-width: 600px) {
+  .score-circle {
+    width: 160px;
+    height: 160px;
+  }
+
+  .score-inner {
+    width: 130px;
+    height: 130px;
+  }
+
+  .advisor-section {
+    padding: 16px;
+  }
+
+  .recommendation-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =================================
+   CREDIT SCORE SPEEDOMETER
+================================= */
+
+.score-meter {
+  position: relative;
+  width: 300px;
+  max-width: 100%;
+  margin: 25px auto 10px;
+}
+
+.speedometer {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.speedometer-score {
+  text-align: center;
+  margin-top: -12px;
+}
+
+.speedometer-score h1 {
+  font-size: 42px;
+  margin: 0;
+  color: #172554;
+  font-weight: 700;
+}
+
+.speedometer-score span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.disclaimer {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.result-card h3 {
+  color: #1e40af;
+  margin: 15px 0;
+}
+
+/* =================================
+   CREDIT IMPROVEMENT ADVISOR
+================================= */
+
+.advisor-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f7f9ff;
+  border: 1px solid #e1e7f5;
+  border-radius: 14px;
+}
+
+.advisor-section h2 {
+  margin: 12px 0;
+  color: #172554;
+}
+
+.advisor-section > p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.recommendation-list {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.recommendation-card {
+  padding: 18px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.recommendation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.recommendation-header h3 {
+  color: #1e293b;
+  font-size: 16px;
+  margin: 0;
+}
+
+.recommendation-card p {
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.priority {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.priority.high {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.priority.medium {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.priority.low {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.advisor-note {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+  .score-meter {
+    width: 260px;
+  }
+
+  .speedometer-score h1 {
+    font-size: 36px;
+  }
+
+  .advisor-section {
+    padding: 16px;
+  }
+
+  .recommendation-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
